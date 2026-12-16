@@ -77,3 +77,11 @@ The [extension](gnome-screenshot-pen-fix@florian203/extension.js) listens for dr
 - The extension does not read screenshot pixels, save input logs or send data over the network.
 
 If you report an issue, include your GNOME Shell version, distribution, session type, tablet and pen models, and whether the same drag works with a mouse or finger. A description of the behavior is enough. Please leave out private screenshots and raw input traces.
+
+
+
+## Disclaimer
+
+Most of this extension was generated with the help of AI. I have reviewed the code and tested it on my Microsoft Surface Pro 8 running CachyOS and GNOME 51.2. I cannot guarantee that it will work on other systems or remain compatible with future updates.
+
+This software is provided without warranty. Use it at your own risk. To the extent permitted by law, I am not liable for any damage or data loss arising from its use.
