@@ -1,0 +1,9 @@
+{
+  "uuid": "gnome-screenshot-pen-fix@florian203",
+  "name": "GNOME Screenshot Pen Fix",
+  "description": "Keep a single screenshot selection when a stylus briefly loses contact during a drag in GNOME Shell.",
+  "shell-version": [
+    "51"
+  ],
+  "version": 1
+}
